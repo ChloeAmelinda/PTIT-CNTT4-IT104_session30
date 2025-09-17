@@ -1,0 +1,14 @@
+{
+  "todos": [
+    {
+      "id": 2,
+      "title": "Giải toán",
+      "completed": false
+    },
+    {
+      "id": 3,
+      "title": "Nấu cơm",
+      "completed": false
+    }
+  ]
+}
